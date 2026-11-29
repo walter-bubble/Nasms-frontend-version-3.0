@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap");
+@import "tailwindcss";
+@theme {
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --color-canvas: #FAF8F5; --color-sand: #F3EFEA; --color-line: #E6DFD5; --color-olive: #2C3628;
+  --color-forest: #14452B; --color-gov: #1B4D2E; --color-sage: #E2E8DF; --color-terra: #A85448; --color-terrabg: #F3E2DF;
+  --color-step:#52946B; --color-gold: #E6C767; --color-ink: #1f271c; --color-leaf: #3d7a52; --color-clay: #A85448; --color-field: #FAF8F5; --color-grain: #E6C767;
+}
+body { background: var(--color-canvas); color: var(--color-ink); font-family: var(--font-sans); }
+:focus-visible { outline: 2px solid var(--color-leaf); outline-offset: 2px; }
+.auth-bg {
+  background: linear-gradient(135deg, rgb(15 42 28 / .58), rgb(20 69 43 / .45)), url("/images/truck-working-field-sunny-day.jpg") 70% center / cover no-repeat, #14452B;
+}
+html { -webkit-text-size-adjust: 100%; }
+input, select, textarea { font-size: 16px; min-height: 2.5rem; }
+img, svg { max-width: 100%; }
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
