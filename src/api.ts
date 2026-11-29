@@ -1,7 +1,13 @@
 import axios, { AxiosError } from "axios";
+import { config } from "./config";
 
-export const TOKEN_KEY = "nasms_token";
-export const api = axios.create({ baseURL: import.meta.env.VITE_API_BASE_URL ?? "http://localhost:8080" });
+export const TOKEN_KEY = config.tokenKey;
+export const api = axios.create({
+  baseURL: config.apiBaseUrl,
+  headers: {
+    "ngrok-skip-browser-warning": "true",
+  },
+});
 const PUBLIC = ["/api/auth/login", "/api/auth/register", "/api/agrovets/apply"];
 
 api.interceptors.request.use((cfg) => {
