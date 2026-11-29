@@ -39,7 +39,14 @@ export function parseError(e: unknown): ApiError {
 }
 
 export type Role = "ADMIN" | "FARMER" | "AGROVET";
-export type User = { id: number; nationalId?: number; userName: string; emailAddress: string; role: Role };
+export type User = {
+  id: number;
+  farmerId?: number;
+  nationalId?: number;
+  userName: string;
+  emailAddress: string;
+  role: Role;
+};
 export type LoanStatus = "APPROVED" | "COMPLETED" | "OVERDUE" | "ACTIVE" | "CANCELED";
 export type LoanType = "CASH_LOAN" | "INPUT_LOAN";
 export type Loan = {
