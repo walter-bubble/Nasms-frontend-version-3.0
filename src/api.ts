@@ -4,10 +4,9 @@ import { config } from "./config";
 export const TOKEN_KEY = config.tokenKey;
 export const api = axios.create({
   baseURL: config.apiBaseUrl,
-  headers: {
-    "ngrok-skip-browser-warning": "true",
+  
   },
-});
+);
 const PUBLIC = ["/api/auth/login", "/api/auth/register", "/api/agrovets/apply"];
 
 api.interceptors.request.use((cfg) => {
